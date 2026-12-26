@@ -1,6 +1,6 @@
 ---
 name: bughunt
-description: Find and fix interaction bugs in games, CRUD apps, AI chat and media apps with seeded self-playing personas, per-step invariant oracles, reproducible failure bundles, and regression replay. Use before a release candidate, after major features, or for an owner's "only happens when I do X" report. Supports Godot, native iOS, and web.
+description: "Reproduce intermittent interaction bugs on exported game, CRUD, chat or media builds. Capture isolated fixture, seeds, timed actions, external events and first expected vs actual failure. Replay and minimize that failure. Clean requires two full passes of every required layer on the final build. Otherwise checkpoint gaps and next case."
 license: MIT
 ---
 
